@@ -5,4 +5,5 @@
 Die ursprüngliche Idee war, die Diagramme als ausklappbare Kacheln darzustellen. Die Kennzahlen, die der Nutzer in dem Moment brauch, sind ausklappbar, während die anderen, die nicht benötigt werden, keinen Platz verbrauchen. Der Nutzer kann die Kennzahlen auswählen und sich die Diagramme entweder nach Werken oder nach Kennzahlen vergleichend anzeigen lassen.
 
 
-### **High-Fid Prototype**
+### **High-Fid Prototype**<br>
+
