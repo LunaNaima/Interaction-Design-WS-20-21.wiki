@@ -1,9 +1,9 @@
-**Low-Fid Scribble<br>**
+### **Low-Fid Scribble<br>**
 
 [Hier](https://github.com/LunaNaima/Interaction-Design-WS-20-21/blob/main/Dashboard_Task%202a.pdf) ist mein low-fid scribble. Meine ursprüngliche Idee war, die drei Werke als slider darzustellen, die bei Bedarf nach rechts ausklappen, damit der Nutzer auch ein Werk komplett ausblenden kann, wenn die Statistiken eines Werks für den Moment nicht nötig sind. Die drei slider haben die jeweilige Werksfarbe, damit sie besser unterscheidbar sind. Im Filter kann der Zeitraum (täglich, wöchentlich, monatlich, jährlich) angegeben und ausgesucht werden, zusätzlich kann die Diagrammart (Balken, Kuchen oder numerisch) gewählt werden.<br>
 Werden Filter gewählt, erscheinen vier Diagramme in den slidern, die ausgewählt sind. Die Diagramme zeigen die Statistiken zu den Kennzahlen, die der Kunde benötigt. Zusätzlich gibt es die Vergleichsfunktion, wenn betätigt, kann der Nutzer aus den verschiedenen Werken, Zeiträumen und Diagrammart auswählen und erhält eine gesammelte Ansicht der gewählten Kennzahlen, Werken und eine prozentuale Veränderung. 
 
-**High-Fid Prototype**<br>
+### **High-Fid Prototype**<br>
 
 [Hier](https://www.figma.com/proto/UU6AA8LWJlhMC9ncNX3FII/Wireframe-Task-%2302b?node-id=4%3A1468&viewport=1101%2C123%2C0.030894489958882332&scaling=scale-down) geht zum High-Fid Prototype.<br>
 Die ursprüngliche Idee mit den slidern habe ich verworfen zugunsten von Diagrammen, die farblich alle drei Werke gleichzeitig in einem Diagramm darstellen. Im Filter kann ein genauer Zeitraum ausgewählt werden; im Beispiel ist es August 2019 bis August 2020. Mittig sind drei Balken mit den genauen Zahlen der Werke über den jeweiligen Zeitraum mit graphischer Unterstützung durch Kreisdiagramme, die den Anteil der Kennzahlen anzeigen. <br>
