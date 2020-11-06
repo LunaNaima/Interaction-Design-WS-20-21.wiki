@@ -1,3 +1,3 @@
-<p style="font-family:roboto regular" "font-size:30px">### Low-Fid Scribble</p><br>
+<p style="font-size:30px">Low-Fid Scribble</p><br>
 
 [Hier](https://github.com/LunaNaima/Interaction-Design-WS-20-21/blob/main/Dashboard_Task%202a.pdf) ist mein low-fid scribble. Meine ursprüngliche Idee war, die drei Werke als slider darzustellen, die bei Bedarf nach rechts ausklappen, damit der Nutzer auch ein Werk komplett ausblenden kann, wenn die Statistiken eines Werks für den Moment nicht nötig sind. Die drei slider haben die jeweilige Werksfarbe, damit sie besser unterscheidbar sind.  
