@@ -6,7 +6,7 @@ Werden Filter gewählt, erscheinen vier Diagramme in den slidern, die ausgewähl
 
 ### **High-Fid Prototype**<br>
 
-[Hier](https://www.figma.com/proto/UU6AA8LWJlhMC9ncNX3FII/Wireframe-Task-%2302b?node-id=4%3A1468&viewport=1101%2C123%2C0.030894489958882332&scaling=scale-down) geht zum High-Fid Prototype.<br>
+[Hier](https://www.figma.com/proto/UU6AA8LWJlhMC9ncNX3FII/Wireframe-Task-%2302b?node-id=4%3A1468&viewport=1101%2C123%2C0.030894489958882332&scaling=scale-down) geht es zum High-Fid Prototype.<br>
 Die ursprüngliche Idee mit den slidern habe ich verworfen zugunsten von Diagrammen, die farblich alle drei Werke gleichzeitig in einem Diagramm darstellen. Im Filter kann ein genauer Zeitraum ausgewählt werden; im Beispiel ist es August 2019 bis August 2020. Mittig sind drei Balken mit den genauen Zahlen der Werke über den jeweiligen Zeitraum mit graphischer Unterstützung durch Kreisdiagramme, die den Anteil der Kennzahlen anzeigen. <br>
 Ist nun ein Zeitraum ausgewählt, erscheinen verschiedene Diagramme auf dem Bildschirm. Farblich wird jedes Werk dargestellt. Durch DragnDrop können die Diagramme die Plätze tauschen, um größer und detaillierter dargestellt zu werden. <br>
 Klickt man auf die Uhr, werden die Zahlen des aktuellen Tages angezeigt. Eine Funktion zum Up- oder Download von verschiedenen Dateitypen ist auch gegeben. Klickt man auf einen bestimmten Punkt in einem Diagramm, zeigt es die genaue Zahl an. Eine Vergleichsfunktion funktioniert so, dass bei Auswählen des Vergleichsicons die Kennzahlen, die verglichen werden sollen, ausgewählt werden können und der Nutzer somit prozentuale Veränderungen für einen Zeitraum sehen kann. 
