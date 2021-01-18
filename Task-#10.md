@@ -7,16 +7,16 @@ As seen below, my idea is about a keyless door. As she nears her house, the inha
 ![](https://github.com/LunaNaima/LunaNaima.github.io/blob/main/Task%2010/Setup%201%20klein1.png?raw=true)<br>
 ![](https://github.com/LunaNaima/LunaNaima.github.io/blob/main/Task%2010/setup%202%201%20klein%201.png?raw=true)<br>
 
-First, I had to establish a serial bluetooth connection between two devices, the ESP32 and my mobile phone. I used the SerialtoSerialBT example library from the Arduino. The code contains the bluetooth library, a check if the bluetooth is properly enabled, the instance "SerialBT", a serial communication baud rate of 115200 (setup) and a loop to send and receive the bluetooth data.<br>
-<br>
-These screenshots are from the bluetooth setup.<br>
+First, I had to establish a serial bluetooth connection between two devices, the ESP32 and my mobile phone. I used the SerialtoSerialBT example library from the Arduino. The code contains the bluetooth library, a check if the bluetooth is properly enabled, the instance "SerialBT", a serial communication baud rate of 115200 (setup) and a loop to send and receive the bluetooth data. These screenshots are from the bluetooth setup. I was able to establish a communication flow between my phone and the input of the serial monitor.<br>
 
 ![](https://github.com/LunaNaima/LunaNaima.github.io/blob/main/Task%2010/Screenshot_20210117-190801%20klein.png?raw=true)
 ![](https://github.com/LunaNaima/LunaNaima.github.io/blob/main/Task%2010/Screenshot_20210117-190707%20klein.png?raw=true)
 ![](https://github.com/LunaNaima/LunaNaima.github.io/blob/main/Task%2010/Screenshot_20210117-190808%20klein.png?raw=true)
 ![](https://github.com/LunaNaima/LunaNaima.github.io/blob/main/Task%2010/Screenshot_20210117-190917%20klein.png?raw=true)<br>
 <br>
-This is the code I used and the test communication.<br>
+This is the code I used to test the communication.<br>
 ![](https://github.com/LunaNaima/LunaNaima.github.io/blob/main/Task%2010/Screenshot%202021-01-17%20190508%20klein.png?raw=true)<br>
 ![](https://github.com/LunaNaima/LunaNaima.github.io/blob/main/Task%2010/Screenshot%202021-01-17%20190937%20klein.png?raw=true)<br>
+<br>
+The bluetooth setup worked, but as I tried to connect the touch-sketch, I ran into some problems. It took me some time to get the code working, since there were often errors. I checked [these](https://randomnerdtutorials.com/esp32-bluetooth-classic-arduino-ide/) [tutorials](https://randomnerdtutorials.com/esp32-touch-pins-arduino-ide/) for help. Also, the touch input number was set too high, which I had to adjust. 
 
