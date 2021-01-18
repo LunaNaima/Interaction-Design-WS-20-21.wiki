@@ -2,7 +2,7 @@
 
 
 Originally, I had a piano concept planned out, with the piano keys playing different snippets of music when pressed. Sadly, I realized that this implementation would be much more pricier than anticipated, so I drew up another concept. <br>
-As seen below, my idea is about a keyless door. As she nears her house, the inhabitant can connect her mobile phone to the ESP by bluetooth and send a keyword ("Alohomora") to the ESP. I used the Serial Bluetooth Terminal for this (screenshots can be viewed below). Then, a activation over the touch sensor GPIO number 4 is required for the door to open. This sensor would be hidden outside the door, so only a person who knows its location would be able to enter the building.<br>
+As seen below, my idea is about a keyless door. As she nears her house, the inhabitant can connect her mobile phone to the ESP by bluetooth and send a keyword ("Alohomora") to the ESP. I used the Serial Bluetooth Terminal for this (screenshots can be viewed below). Then, a activation over the touch sensor GPIO number 4 is required for the door to open. This sensor would be hidden outside the door, so only a person who knows its location would be able to enter the building. Only the combination of the keyword and touchpad being activated can open the door.<br>
 
 ![](https://github.com/LunaNaima/LunaNaima.github.io/blob/main/Task%2010/Setup%201%20klein1.png?raw=true)<br>
 ![](https://github.com/LunaNaima/LunaNaima.github.io/blob/main/Task%2010/setup%202%201%20klein%201.png?raw=true)<br>
@@ -18,5 +18,7 @@ This is the code I used to test the communication.<br>
 ![](https://github.com/LunaNaima/LunaNaima.github.io/blob/main/Task%2010/Screenshot%202021-01-17%20190508%20klein.png?raw=true)<br>
 ![](https://github.com/LunaNaima/LunaNaima.github.io/blob/main/Task%2010/Screenshot%202021-01-17%20190937%20klein.png?raw=true)<br>
 <br>
-The bluetooth setup worked, but as I tried to connect the touch-sketch, I ran into some problems. It took me some time to get the code working, since there were often errors. I checked [these](https://randomnerdtutorials.com/esp32-bluetooth-classic-arduino-ide/) [tutorials](https://randomnerdtutorials.com/esp32-touch-pins-arduino-ide/) for help. Also, the touch input number was set too high, which I had to adjust. 
+The bluetooth setup worked, but as I tried to connect the touch-sketch, I ran into some problems. It took me some time to get the code working, since there were often errors. I checked [these](https://randomnerdtutorials.com/esp32-bluetooth-classic-arduino-ide/) [tutorials](https://randomnerdtutorials.com/esp32-touch-pins-arduino-ide/) for help. Also, the touch input number was set too high, which I had to adjust. I set up a timer with one second that would define the waiting time between sending the keyword and touching the pad. 
+Here is the code I used and here is the video of the setup.<br>
 
+<video src="Task #10/Videos/Video ESP32.mp4" width="320" height="200" controls preload></video>
